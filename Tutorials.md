@@ -1,8 +1,8 @@
 Tutorials:
 
-* Create Asset
+* [Create Asset](https://github.com/jenkinsci/cons3rt-plugin/wiki/Tutorial---Create-Asset)
 
-* Upload Asset
+* [Upload Asset](https://github.com/jenkinsci/cons3rt-plugin/wiki/Tutorial---Upload-Asset)
 
-* Launch Deployment Run
+* [Launch Deployment Run](https://github.com/jenkinsci/cons3rt-plugin/wiki/Tutorial---Launch-Deployment-Run)
 
